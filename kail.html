@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kail Latumbo — ICT Student Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0f1624;
+            color: #e6eef6;
+        }
+        header {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(8px);
+        }
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #b8c2d1;
+            font-weight: 600;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+        .section {
+            padding: 60px 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        #home h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+        #home p {
+            font-size: 18px;
+            color: #b8c2d1;
+            line-height: 1.5;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+        .team-member {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .team-photo {
+            width: 70px;
+            height: 70px;
+            background: #4f46e5;
+            border-radius: 12px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            margin-top: 8px;
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+        button {
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            background: #4f46e5;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #b8c2d1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2 style="margin:0">Kail Latumbo</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#us">Us</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="section">
+        <h1>Hello, I'm Kail Latumbo</h1>
+        <p>I'm a 19-year-old ICT student passionate about technology, web development, and creating meaningful digital experiences. This website showcases who I am, what I do, and how you can reach me.</p>
+    </section>
+
+    <section id="us" class="section">
+        <h2>Us</h2>
+        <p>This section highlights the people who inspire, support, and collaborate with me in my ICT journey.</p>
+
+        <div class="card">
+            <div class="team-member">
+                <div class="team-photo"></div>
+                <div>
+                    <h3 style="margin:5px 0">Kail Latumbo</h3>
+                    <p style="margin:0;color:#b8c2d1">ICT Student • Developer • Learner</p>
+                </div>
+            </div>
+
+            <p style="color:#b8c2d1">I believe that success comes from continuous learning, collaboration, and passion for innovation. I work closely with classmates, mentors, and family who shape my growth and inspire me every day.</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About</h2>
+        <div class="card">
+            <p>I am currently an ICT student focused on developing my skills in programming, web design, and hardware fundamentals. My goal is to become a skilled IT professional capable of building modern, efficient, and user-friendly digital solutions.</p>
+
+            <p>At 19, I am continuously exploring new technologies, improving my coding skills, and creating projects that help me grow in the ICT field. I am motivated by curiosity, creativity, and the desire to make technology useful for everyone.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p style="color:#b8c2d1">Feel free to send a message — I’d love to connect!</p>
+
+        <div class="card">
+            <label>Name</label>
+            <input type="text" placeholder="Your name" />
+
+            <label>Email</label>
+            <input type="email" placeholder="Your email" />
+
+            <label>Message</label>
+            <textarea placeholder="Write your message..."></textarea>
+
+            <button>Send</button>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Kail Latumbo — All Rights Reserved
+    </footer>
+</body>
+</html>
